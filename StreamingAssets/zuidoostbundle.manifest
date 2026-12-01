@@ -1,0 +1,46 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.28f1
+CRC: 3037057658
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: dc0d1445fda77c9a0756a230a6a9b243
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bbd53839fd0a8f4d13604ba7315a8527
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8c9105c26992d6779fc2d6516c220562
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 725deca56fed1b24da6faceaf7e8828a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d6401780aae41881f9befb67adcd53b0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c12702bc992978b43b2e53562d173b5c, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: eu.netherlands3d.coordinates.Runtime
+  ClassName: Netherlands3D.Coordinates.CoordinateSystem
+Assets:
+- Assets/_Functionalities/AssetBundles/AssetBundleAssets/zuidoost.obj
+- Assets/_Functionalities/AssetBundles/AssetBundleAssets/zuidoostprefab.prefab
+Dependencies: []
